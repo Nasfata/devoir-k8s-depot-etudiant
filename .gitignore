@@ -4,3 +4,5 @@ kubeconfig*
 .token
 *.pem
 .env
+# Dépôt Git indépendant
+/k8s-gitops/
